@@ -1,112 +1,28 @@
-import React from "react";
-import { routes } from "@/routes";
-import NavbarCentered from "@/components/ui/NavbarCentered";
-import HeroSplit from "@/components/sections/hero/HeroSplit";
-import FeaturesDetailedSteps from "@/components/sections/features/FeaturesDetailedSteps";
-import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
-import FaqSimple from "@/components/sections/faq/FaqSimple";
-import FooterSimple from "@/components/sections/footer/FooterSimple";
+import ContactSplitFormParallax from "@/components/sections/contact/ContactSplitFormParallax";
+import Button from "@/components/ui/Button";
+import TextAnimation from "@/components/ui/TextAnimation";
+import ImageOrVideo from "@/components/ui/ImageOrVideo";
+import ScrollReveal from "@/components/ui/ScrollReveal";
+import { cls } from "@/lib/utils";
 
 export default function BookingPage() {
-  const navItems = routes.map((r) => ({ name: r.label, href: r.path }));
-
   return (
-    <div className="min-h-screen bg-background text-foreground flex flex-col">
-      <NavbarCentered
-        logo="Aura Studio"
-        navItems={navItems}
-        ctaButton={{ text: "Book Now", href: "#booking-form" }}
-      />
-
-      <HeroSplit
-        tag="Easy Scheduling"
-        title="Schedule Your Next Service in Seconds"
-        description="Select your preferred date, choose a service, and lock in your appointment with our seamless online booking system."
-        primaryButton={{ text: "Book Appointment", href: "#booking-form" }}
-        secondaryButton={{ text: "Explore Services", href: "/services" }}
-        imageSrc="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80"
+    <>
+      <div data-webild-section="ContactSplitFormParallax"><ContactSplitFormParallax
+        tag="RESERVE YOUR SESSION"
+        title="Schedule Your Bespoke Nail Experience"
+        description="Select your desired manicure, custom gel art, or luxury spa treatment. Allow our master technicians to curate your moment of relaxation."
+        inputs={[{"name":"fullName","type":"text","placeholder":"Your Full Name","required":true},{"name":"email","type":"email","placeholder":"Email Address","required":true},{"name":"service","type":"text","placeholder":"Desired Service (e.g., Bespoke Art, Gel Mani)","required":true},{"name":"dateTime","type":"text","placeholder":"Preferred Date & Time","required":true}]}
+        textarea={{"name":"notes","placeholder":"Special requests, nail shape preferences, or nail art ideas...","rows":4,"required":false}}
+        buttonText="Confirm Reservation"
+        ctaLinks={[{"icon":"Phone","label":"+1 (555) 839-5893","href":"tel:+15558395893"},{"icon":"MapPin","label":"142 Atelier Way, Suite 4","href":"#location"},{"icon":"Clock","label":"Mon–Sat: 9am – 7pm","href":"#hours"}]}
+        imageSrc="https://img.freepik.com/free-photo/woman-showing-her-beautiful-manicure_23-2149250085.jpg"
         textAnimation="slide-up"
-      />
-
-      <FeaturesDetailedSteps
-        tag="How It Works"
-        title="Three Simple Steps to Lock In Your Time"
-        description="Booking with us is fast, transparent, and completely hassle-free."
-        steps={[
-          {
-            tag: "Step 01",
-            title: "Select Service",
-            subtitle: "Choose what you need",
-            description: "Pick from our wide range of consultations, maintenance packages, or custom expert services."
-          },
-          {
-            tag: "Step 02",
-            title: "Pick Date & Time",
-            subtitle: "Real-time calendar",
-            description: "Find an open slot that fits perfectly into your busy daily schedule."
-          },
-          {
-            tag: "Step 03",
-            title: "Confirm Booking",
-            subtitle: "Instant confirmation",
-            description: "Receive instant email and SMS reminders with full appointment details and calendar invites."
-          }
-        ]}
-        textAnimation="slide-up"
-      />
-
-      <div id="booking-form">
-        <ContactSplitForm
-          tag="Appointment Form"
-          title="Reserve Your Spot"
-          description="Fill out your details below to finalize your booking. We will send a confirmation right away."
-          inputs={[
-            { name: "fullName", type: "text", placeholder: "Full Name", required: true },
-            { name: "email", type: "email", placeholder: "Email Address", required: true },
-            { name: "phone", type: "tel", placeholder: "Phone Number", required: true },
-            { name: "service", type: "text", placeholder: "Desired Service (e.g. Premium Consultation)", required: true },
-            { name: "bookingDate", type: "date", placeholder: "Select Date", required: true }
-          ]}
-          textarea={{ name: "notes", placeholder: "Special requests or additional details...", rows: 3, required: false }}
-          buttonText="Confirm & Complete Booking"
-          imageSrc="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
-          textAnimation="slide-up"
-        />
-      </div>
-
-      <FaqSimple
-        tag="Booking FAQ"
-        title="Frequently Asked Questions"
-        description="Got questions before scheduling? Find answers to common queries right here."
-        items={[
-          {
-            question: "Can I reschedule or cancel my appointment?",
-            answer: "Yes, you can reschedule or cancel up to 24 hours prior to your scheduled time with no penalty fee."
-          },
-          {
-            question: "Will I receive a booking confirmation?",
-            answer: "Immediately after submitting the form, you'll get an email confirmation with calendar links and details."
-          },
-          {
-            question: "Are virtual sessions available?",
-            answer: "Yes, we offer both in-person and online appointments depending on the service you select."
-          }
-        ]}
-        textAnimation="slide-up"
-      />
-
-      <FooterSimple
-        brand="Aura Studio"
-        columns={[
-          { title: "Navigation", items: [{ label: "Home", href: "/" }, { label: "Services", href: "/services" }, { label: "Booking", href: "/booking" }] },
-          { title: "Support", items: [{ label: "Contact", href: "/contact" }, { label: "FAQs", href: "#faq" }] }
-        ]}
-        copyright="© 2025 Aura Studio. All rights reserved."
-        links={[
-          { label: "Privacy Policy", href: "#" },
-          { label: "Terms of Service", href: "#" }
-        ]}
-      />
-    </div>
+      /></div>
+      <div data-webild-section="FeaturesDetailedSteps"><section aria-label="Features detailed steps section" className="py-20"><div className="flex flex-col gap-8 md:gap-10"><div className="flex flex-col items-center w-content-width mx-auto gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>RESERVATION PROCESS</p></div><TextAnimation text="How to Book Your Luxury Nail Experience" variant="slide-up" gradientText={true} tag="h2" className="md:max-w-8/10 text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-center text-balance" /><TextAnimation text="Reserving your bespoke nail treatment is effortless. Follow three simple steps to customize your serene pampering session." variant="slide-up" gradientText={false} tag="p" className="md:max-w-7/10 text-lg md:text-xl leading-snug text-center text-balance" /><div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3"><Button text="Reserve Now" href="#booking-form" variant="primary" /><Button text="View Menu" href="#services" variant="secondary" animationDelay={0.1} /></div></div><div className="flex flex-col w-content-width mx-auto gap-5"><ScrollReveal variant="slide-up" key="Select Your Service" className="flex flex-col md:flex-row justify-between 2xl:w-8/10 mx-auto gap-6 p-6 md:p-10 card rounded overflow-hidden"><div className="flex flex-col justify-between w-full md:w-1/2"><div className="flex flex-col gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>STEP 01</p></div><h3 className="text-7xl md:text-8xl font-semibold leading-[1.15] text-balance">Select Your Service</h3></div><div className="block md:hidden w-full h-px my-5 bg-accent/20" /><div className="flex flex-col gap-2"><h4 className="text-2xl md:text-3xl font-semibold leading-snug text-balance">Bespoke Manicures & Art</h4><p className="text-base md:text-lg leading-snug text-balance">Choose from our signature Russian manicures, gel extensions, or custom hand-painted nail artistry.</p></div></div><div className="flex flex-col w-full md:w-35/100 gap-10"><span className="hidden md:block self-end text-7xl md:text-8xl font-semibold text-accent"></span><div className="aspect-square rounded overflow-hidden -rotate-3"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/manicurist-master-makes-manicure-hardware-nail-treatment-salon_1157-48866.jpg" /></div></div></ScrollReveal>
+<ScrollReveal variant="slide-up" key="Choose Your Artist" className="flex flex-col md:flex-row justify-between 2xl:w-8/10 mx-auto gap-6 p-6 md:p-10 card rounded overflow-hidden"><div className="flex flex-col justify-between w-full md:w-1/2"><div className="flex flex-col gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>STEP 02</p></div><h3 className="text-7xl md:text-8xl font-semibold leading-[1.15] text-balance">Choose Your Artist</h3></div><div className="block md:hidden w-full h-px my-5 bg-accent/20" /><div className="flex flex-col gap-2"><h4 className="text-2xl md:text-3xl font-semibold leading-snug text-balance">Master Nail Technicians</h4><p className="text-base md:text-lg leading-snug text-balance">Select your preferred specialist or let us match you with an artist suited to your desired aesthetic.</p></div></div><div className="flex flex-col w-full md:w-35/100 gap-10"><span className="hidden md:block self-end text-7xl md:text-8xl font-semibold text-accent"></span><div className="aspect-square rounded overflow-hidden -rotate-3"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/beautician-applying-nail-polish-customer-s-nails-beauty-salon_23-2148083042.jpg" /></div></div></ScrollReveal>
+<ScrollReveal variant="slide-up" key="Pick Date & Time" className="flex flex-col md:flex-row justify-between 2xl:w-8/10 mx-auto gap-6 p-6 md:p-10 card rounded overflow-hidden"><div className="flex flex-col justify-between w-full md:w-1/2"><div className="flex flex-col gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>STEP 03</p></div><h3 className="text-7xl md:text-8xl font-semibold leading-[1.15] text-balance">Pick Date & Time</h3></div><div className="block md:hidden w-full h-px my-5 bg-accent/20" /><div className="flex flex-col gap-2"><h4 className="text-2xl md:text-3xl font-semibold leading-snug text-balance">Seamless Scheduling</h4><p className="text-base md:text-lg leading-snug text-balance">Find a time slot that suits your schedule, with private suite reservation options available.</p></div></div><div className="flex flex-col w-full md:w-35/100 gap-10"><span className="hidden md:block self-end text-7xl md:text-8xl font-semibold text-accent"></span><div className="aspect-square rounded overflow-hidden -rotate-3"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/close-up-woman-getting-her-nails-done_23-2149171285.jpg" /></div></div></ScrollReveal></div></div></section></div>
+      <div data-webild-section="ContactCta"><section aria-label="Contact section" className="py-20"><div className="w-content-width mx-auto"><ScrollReveal variant="fade"><div className="flex flex-col items-center gap-8 md:gap-10 py-20 px-8 rounded card"><div className="flex flex-col items-center gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>RESERVE YOUR APPOINTMENT</p></div><TextAnimation text="Elevate your self-care with an opulent, tailored pampering session." variant="slide-up" gradientText={true} tag="h2" className="md:max-w-8/10 text-5xl 2xl:text-6xl leading-[1.15] font-semibold text-center text-balance" /><div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3"><Button text="Select Services" href="#services" variant="primary" /><Button text="Call Concierge" href="#contact" variant="secondary" animationDelay={0.1} /></div></div></div></ScrollReveal></div></section></div>
+    </>
   );
 }
