@@ -23,10 +23,7 @@ export default function Layout() {
     "name": "Contact",
     "href": "#contact"
   },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
+
   {
     "name": "Why Us",
     "href": "#why-us"
@@ -35,7 +32,6 @@ export default function Layout() {
     "name": "Metrics",
     "href": "#metrics"
   },
-  { name: "Booking", href: "/booking" },
 
 ];
 
