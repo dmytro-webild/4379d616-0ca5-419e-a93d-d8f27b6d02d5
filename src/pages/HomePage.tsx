@@ -216,7 +216,7 @@ export default function HomePage() {
         {
           name: "Elena V.",
           role: "Master Stylist",
-          imageSrc: "http://img.b2bpic.net/free-photo/female-artist-painting-studio_1303-11432.jpg",
+          imageSrc: "https://storage.googleapis.com/webild/users/user_3IQ5xYwYGjaLueDsLTFaXR123G3/uploaded-1787756752993-c6zgx1aw.jpg",
         },
         {
           name: "Marcus C.",
