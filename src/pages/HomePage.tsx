@@ -2,7 +2,6 @@ import ContactCta from '@/components/sections/contact/ContactCta';
 import FaqSimple from '@/components/sections/faq/FaqSimple';
 import FeaturesRevealCards from '@/components/sections/features/FeaturesRevealCards';
 import FeaturesRevealCardsBento from '@/components/sections/features/FeaturesRevealCardsBento';
-import HeroCenteredLogos from '@/components/sections/hero/HeroCenteredLogos';
 import MetricsFeatureCards from '@/components/sections/metrics/MetricsFeatureCards';
 import TeamGlassCards from '@/components/sections/team/TeamGlassCards';
 import TestimonialColumnMarqueeCards from '@/components/sections/testimonial/TestimonialColumnMarqueeCards';
@@ -11,37 +10,6 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 export default function HomePage() {
   return (
     <>
-  <div id="hero" data-section="hero">
-    <SectionErrorBoundary name="hero">
-          <HeroCenteredLogos
-      avatarsSrc={[
-        "http://img.b2bpic.net/free-photo/beautiful-woman-looking-out-ocean-round-window_23-2151995401.jpg",
-        "http://img.b2bpic.net/free-photo/fashionable-model-posing-studio-stylish-outfit-rock-leather-style-trend_285396-9687.jpg",
-        "http://img.b2bpic.net/free-photo/beautiful-young-woman-with-two-boxes-climbing-stairs-home-unboxing_169016-69753.jpg",
-        "http://img.b2bpic.net/free-photo/beautiful-girl-with-red-lips_158538-8529.jpg",
-      ]}
-      avatarText="Trusted by 5,000+ satisfied clients"
-      title="Unrivaled Elegance at Your Fingertips"
-      description="Indulge in a bespoke nail care experience crafted for the modern individual. Where precision meets artistry."
-      primaryButton={{
-        text: "View Services",
-        href: "#services",
-      }}
-      secondaryButton={{
-        text: "Book Appointment",
-        href: "#contact",
-      }}
-      names={[
-        "Sarah",
-        "Michael",
-        "Emily",
-        "David",
-      ]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-s-hands-holding-plant-side-view_23-2149640629.jpg"
-      textAnimation="fade-blur"
-    />
-    </SectionErrorBoundary>
-  </div>
 
   <div id="services" data-section="services">
     <SectionErrorBoundary name="services">
